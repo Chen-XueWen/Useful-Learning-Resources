@@ -23,7 +23,7 @@ A consolidated list of useful learning resources across topics.
 | --- | --- | --- |
 | **Han's Generative AI Quest (Han Yu)** | From-scratch deep dives into language models and agentic workflows: KV cache, Flash Attention, quantization (INT8/NF4), Mixture-of-Experts, LoRA, VLMs, GRPO/RL, and tool calling | [bearbearyu1223.github.io](https://bearbearyu1223.github.io/) |
 
-## Developer Tools & Free Tiers
+## Developer Tools
 
 | Resource | Description | URL |
 | --- | --- | --- |
