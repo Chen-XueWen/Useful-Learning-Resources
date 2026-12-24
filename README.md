@@ -25,6 +25,15 @@ A consolidated list of useful learning resources across topics.
 | **After Coding Is Solved: What Remains for Engineers? (Semi AI Radar)** | Synthesizes 2026 talks from Simon Willison, Boris Cherny, Andrej Karpathy, Satya Nadella, and Kent Beck into 4 consensuses (spec/verification bottleneck, non-outsourced understanding, agent orchestration) and 3 open debates (builder vs. specialist, dark factories, AI mania). Includes illustrated English write-up with diagrams | [Write-up](notes/after-coding-is-solved.md) / [YouTube](https://youtu.be/soLgqhirjt4) |
 | **LLM Architecture Gallery (Sebastian Raschka)** | Visual catalog of modern LLM architectures with architecture diagrams, fact sheets, side-by-side model comparisons, a memory calculator, and filters by release date, parameter size, and design details | [sebastianraschka.com/llm-architecture-gallery](https://sebastianraschka.com/llm-architecture-gallery/) |
 
+## Reinforcement Learning
+
+| Resource | Description | URL |
+| --- | --- | --- |
+| **RL Course (David Silver)** | Classic introductory lecture series on reinforcement learning fundamentals (MDPs, dynamic programming, model-free prediction and control, value function approximation, policy gradients) | [youtube.com/watch?v=2pWv7GOvuf0](https://www.youtube.com/watch?v=2pWv7GOvuf0) |
+| **CS 285: Deep Reinforcement Learning (Sergey Levine, UC Berkeley)** | Graduate course covering reinforcement learning with neural networks, policy gradients, actor-critic methods, Q-learning, model-based RL, and offline RL | [youtube.com/watch?v=JHrlF10v2Og](https://www.youtube.com/watch?v=JHrlF10v2Og) |
+| **DeepSeekMath** | Paper introducing Group Relative Policy Optimization (GRPO), an RL algorithm widely used for post-training and reasoning in LLMs | [arxiv.org/abs/2402.03300](https://arxiv.org/abs/2402.03300) |
+| **Tülu 3** | Paper introducing Reinforcement Learning with Verifiable Rewards (RLVR), training models with rewards tied strictly to verified correct answers | [arxiv.org/abs/2411.15124](https://arxiv.org/abs/2411.15124) |
+
 ## Developer Tools
 
 | Resource | Description | URL |
