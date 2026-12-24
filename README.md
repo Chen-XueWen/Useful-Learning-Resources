@@ -23,6 +23,7 @@ A consolidated list of useful learning resources across topics.
 | --- | --- | --- |
 | **Han's Generative AI Quest (Han Yu)** | From-scratch deep dives into language models and agentic workflows: KV cache, Flash Attention, quantization (INT8/NF4), Mixture-of-Experts, LoRA, VLMs, GRPO/RL, and tool calling | [bearbearyu1223.github.io](https://bearbearyu1223.github.io/) |
 | **After Coding Is Solved: What Remains for Engineers? (Semi AI Radar)** | Synthesizes 2026 talks from Simon Willison, Boris Cherny, Andrej Karpathy, Satya Nadella, and Kent Beck into 4 consensuses (spec/verification bottleneck, non-outsourced understanding, agent orchestration) and 3 open debates (builder vs. specialist, dark factories, AI mania). Includes illustrated English write-up with diagrams | [Write-up](notes/after-coding-is-solved.md) / [YouTube](https://youtu.be/soLgqhirjt4) |
+| **LLM Architecture Gallery (Sebastian Raschka)** | Visual catalog of modern LLM architectures with architecture diagrams, fact sheets, side-by-side model comparisons, a memory calculator, and filters by release date, parameter size, and design details | [sebastianraschka.com/llm-architecture-gallery](https://sebastianraschka.com/llm-architecture-gallery/) |
 
 ## Developer Tools
 
