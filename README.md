@@ -10,7 +10,7 @@ A consolidated list of useful learning resources across topics.
 | **GPU Mode Lectures** | Lectures on CUDA, GPU kernels, Triton and performance optimization | [github.com/gpu-mode/lectures](https://github.com/gpu-mode/lectures) |
 | **Awesome-LLM-Inference** | Research papers and code on LLM inference optimization | [github.com/xlite-dev/Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) |
 | **GPU Perf Engineering Resources** | Material from GPU fundamentals to production inference performance | [github.com/wafer-ai/gpu-perf-engineering-resources](https://github.com/wafer-ai/gpu-perf-engineering-resources) |
-| **Techniques to Make LLM Inference Cheaper and Faster (Kalyan KS)** | Animated GIF summarizing 14 inference optimization techniques: KV Cache, Prompt Caching, Speculative Decoding, Continuous Batching, Paged Attention, Flash Attention, Quantization, MoE, Sliding Window, Distillation, Model Routing, Semantic Cache, Parallel Tool Calls, and Context Trimming | [GIF Note](notes/llm-inference-optimization-techniques.md) / [GIF](notes/imgs/llm-inference-optimization-techniques.gif) / [LinkedIn](https://www.linkedin.com/posts/kalyanksnlp_techniques-to-make-llm-inference-cheaper-share-7541088045656252416-0Inl/) |
+| **Techniques to Make LLM Inference Cheaper and Faster (Kalyan KS)** | Animated GIF summarizing 14 inference optimization techniques | [GIF Note](notes/llm-inference-optimization-techniques.md) / [GIF](notes/imgs/llm-inference-optimization-techniques.gif) / [LinkedIn](https://www.linkedin.com/posts/kalyanksnlp_techniques-to-make-llm-inference-cheaper-share-7541088045656252416-0Inl/) |
 
 ## System Design
 
