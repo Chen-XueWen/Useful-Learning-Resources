@@ -17,6 +17,7 @@ A consolidated list of useful learning resources across topics.
 | Resource | Description | URL |
 | --- | --- | --- |
 | **Give Me 16 Minutes, I'll Give You 1000+ Hours of System Design Knowledge (Eric Tech)** | Distills Designing Data-Intensive Applications into 11 short lessons: system architecture, failure modes, safe rollouts, scaling, SQL vs NoSQL, ACID, indexes, LSM trees vs B-trees, and inter-service communication | [youtube.com/watch?v=v3yiCJl77U8](https://www.youtube.com/watch?v=v3yiCJl77U8) |
+| **System Design Primer (Donne Martin)** | Comprehensive open-source guide to designing large-scale systems and preparing for system design interviews, with diagrams, worked solutions, and Anki flashcards | [github.com/donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) |
 
 ## LLMs & Generative AI
 
