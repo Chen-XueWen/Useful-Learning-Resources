@@ -37,6 +37,12 @@ A consolidated list of useful learning resources across topics.
 | **DeepSeekMath** | Paper introducing Group Relative Policy Optimization (GRPO), an RL algorithm widely used for post-training and reasoning in LLMs | [arxiv.org/abs/2402.03300](https://arxiv.org/abs/2402.03300) |
 | **Tülu 3** | Paper introducing Reinforcement Learning with Verifiable Rewards (RLVR), training models with rewards tied strictly to verified correct answers | [arxiv.org/abs/2411.15124](https://arxiv.org/abs/2411.15124) |
 
+## Robotics
+
+| Resource | Description | URL |
+| --- | --- | --- |
+| **Introduction to Robotics (Anirudha Majumdar, Princeton University)** | Public Princeton course (undergrad & PhD track ROB 549) with lecture videos, slides, notes, and Crazyflie quadrotor assignments covering motion planning, feedback control, state estimation, SLAM, imitation learning, VLAs, RL, and world models | [irom-lab.princeton.edu/intro-to-robotics](https://irom-lab.princeton.edu/intro-to-robotics/) |
+
 ## Developer Tools
 
 | Resource | Description | URL |
